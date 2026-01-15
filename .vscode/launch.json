@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug hud",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/usr/local/mppxfr/hud/hud",
+            "args": [4003],
+            "stopAtEntry": false,
+            "cwd": "/usr/local/mppxfr/hud",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "preLaunchTask": "Build hud",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}
